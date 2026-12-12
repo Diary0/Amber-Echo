@@ -1,0 +1,6 @@
+{
+  "name": "Amber Echo",
+  "description": "An atmospheric mobile-first 2D puzzle-platformer set in a forgotten subterranean temple, combining sonar echolocation and time-freezing amber stasis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
